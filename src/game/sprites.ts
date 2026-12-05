@@ -684,14 +684,7 @@ const BOSS_WINGED_DATA_URI =
 function hydrateWingedBossAtlas(atlas: Record<SpriteKey, SpriteEntry>) {
   if (typeof Image === 'undefined') return;
   const img = new Image();
-  const isFileProtocol =
-    typeof window !== 'undefined' && window.location.protocol === 'file:';
-  img.src = isFileProtocol ? BOSS_WINGED_DATA_URI : '/assets/aistudio/image_db91f6a5.png';
-  img.onerror = () => {
-    if (img.src !== BOSS_WINGED_DATA_URI) {
-      img.src = BOSS_WINGED_DATA_URI;
-    }
-  };
+  img.src = BOSS_WINGED_DATA_URI;
   img.onload = () => {
     const bw = 78;
     const bh = 102;

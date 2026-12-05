@@ -8,7 +8,9 @@ interface TitleOverlayProps {
 
 export const TitleOverlay: React.FC<TitleOverlayProps> = ({ bestScore, onStart }) => {
   const isStandaloneFile =
-    typeof window !== 'undefined' && window.location.protocol === 'file:';
+    typeof window !== 'undefined' &&
+    (window.location.protocol === 'file:' ||
+      window.location.pathname.endsWith('LaCasaDeLosMuertos16Bit.html'));
 
   return (
     <div className="fixed inset-0 z-30 flex flex-col justify-between p-6 md:p-12 pointer-events-none bg-gradient-to-r from-[#090811]/90 via-[#090811]/45 to-transparent">
@@ -55,7 +57,7 @@ export const TitleOverlay: React.FC<TitleOverlayProps> = ({ bestScore, onStart }
 
           {!isStandaloneFile && (
             <a
-              href="/LaCasaDeLosMuertos16Bit.html"
+              href="./LaCasaDeLosMuertos16Bit.html"
               download="LaCasaDeLosMuertos16Bit.html"
               data-download-html="true"
               className="inline-flex items-center gap-2 px-5 py-3.5 bg-[#1a142d]/95 hover:bg-[#2a2147] active:translate-y-0.5 text-[#f3efe0] font-pixel text-xs md:text-sm tracking-wider border-2 border-[#7c6fa0] snes-bevel cursor-pointer transition-colors whitespace-nowrap"

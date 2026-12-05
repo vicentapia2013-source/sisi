@@ -67,12 +67,14 @@ const html = `<!doctype html>
 </html>
 `;
 
+const rootOut = path.join(rootDir, 'LaCasaDeLosMuertos16Bit.html');
 const publicOut = path.join(rootDir, 'public', 'LaCasaDeLosMuertos16Bit.html');
 const distOut = path.join(rootDir, 'dist', 'LaCasaDeLosMuertos16Bit.html');
 
 fs.mkdirSync(path.dirname(publicOut), { recursive: true });
+fs.writeFileSync(rootOut, html, 'utf8');
 fs.writeFileSync(publicOut, html, 'utf8');
 fs.writeFileSync(distOut, html, 'utf8');
 
 const sizeKb = (Buffer.byteLength(html, 'utf8') / 1024).toFixed(1);
-console.log(`Standalone Windows HTML generated: ${publicOut} (${sizeKb} KB)`);
+console.log(`Standalone Windows HTML generated: ${rootOut} (${sizeKb} KB)`);

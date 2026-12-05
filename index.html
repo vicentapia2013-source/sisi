@@ -9,6 +9,24 @@
     <meta property="og:description" content="Shooter sobre rieles estilo House of the Dead con gráficos pixel art de 16 bits estilo SNES." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        var target = './LaCasaDeLosMuertos16Bit.html' + window.location.search + window.location.hash;
+        if (window.location.protocol === 'file:') {
+          window.location.replace(target);
+          return;
+        }
+        window.addEventListener(
+          'error',
+          function (e) {
+            if (!window.__GAME_BOOTED__ && e && e.target && e.target.tagName === 'SCRIPT') {
+              window.location.replace(target);
+            }
+          },
+          true
+        );
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
@@ -18,4 +36,3 @@
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-
