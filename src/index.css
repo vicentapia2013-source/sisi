@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #090811;
+    color: #f3efe0;
+    font-family: 'Chakra Petch', system-ui, sans-serif;
+  }
+}
+
+.font-pixel {
+  font-family: 'Silkscreen', 'Chakra Petch', monospace;
+}
+
+.font-arcade {
+  font-family: 'Chakra Petch', system-ui, sans-serif;
+}
+
+.pixelated-canvas {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.snes-scanlines {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0px,
+    rgba(0, 0, 0, 0) 2px,
+    rgba(6, 5, 12, 0.22) 3px,
+    rgba(6, 5, 12, 0.22) 4px
+  );
+}
+
+.snes-text-shadow {
+  text-shadow: 2px 2px 0 #090811, -1px -1px 0 #090811, 1px -1px 0 #090811, -1px 1px 0 #090811;
+}
+
+.snes-bevel {
+  box-shadow:
+    inset 2px 2px 0 rgba(255, 255, 255, 0.14),
+    inset -2px -2px 0 rgba(0, 0, 0, 0.65),
+    0 4px 0 #05040a;
+}

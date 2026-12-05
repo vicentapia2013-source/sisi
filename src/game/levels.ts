@@ -1,0 +1,311 @@
+import type { RailSegment } from './types';
+
+export const RAIL_SEGMENTS: RailSegment[] = [
+  // ======================== ZONA 1: PORTÓN DEL CEMENTERIO ========================
+  {
+    id: 'z1-gate',
+    zoneIndex: 0,
+    zoneName: 'Portón del Cementerio',
+    theme: 'courtyard',
+    startZ: 0,
+    endZ: 26,
+    curveX: 0,
+    yawOffset: 0,
+    encounter: {
+      triggerZ: 13,
+      label: '¡ZOMBIS EN EL PORTÓN!',
+      spawns: [
+        { kind: 'zombie', offsetX: -1.1, offsetZ: 8.5, delay: 0 },
+        { kind: 'zombie', offsetX: 1.0, offsetZ: 10.2, delay: 0.35 },
+        { kind: 'hound', offsetX: 0.1, offsetZ: 11.5, delay: 0.9 },
+      ],
+    },
+    props: [
+      { kind: 'crate', offsetX: -1.65, z: 11.5 },
+      { kind: 'survivor', offsetX: 1.35, z: 16.0 },
+      { kind: 'medkit', offsetX: 1.65, z: 22.0 },
+    ],
+  },
+  {
+    id: 'z1-path',
+    zoneIndex: 0,
+    zoneName: 'Portón del Cementerio',
+    theme: 'courtyard',
+    startZ: 26,
+    endZ: 54,
+    curveX: 0.35,
+    yawOffset: 0.06,
+    encounter: {
+      triggerZ: 40,
+      label: 'EMBOSCADA EN EL PATIO',
+      spawns: [
+        { kind: 'hound', offsetX: -1.3, offsetZ: 9.0, delay: 0 },
+        { kind: 'zombie', offsetX: 0.4, offsetZ: 9.5, delay: 0.25 },
+        { kind: 'zombie', offsetX: -0.5, offsetZ: 11.5, delay: 0.7 },
+        { kind: 'cultist', offsetX: 1.4, offsetZ: 12.2, delay: 1.0 },
+      ],
+    },
+    props: [
+      { kind: 'survivor', offsetX: -1.35, z: 38.0 },
+      { kind: 'crate', offsetX: 1.55, z: 46.0 },
+    ],
+  },
+  {
+    id: 'z1-mausoleum',
+    zoneIndex: 0,
+    zoneName: 'Portón del Cementerio',
+    theme: 'courtyard',
+    startZ: 54,
+    endZ: 84,
+    curveX: -0.35,
+    yawOffset: -0.05,
+    encounter: {
+      triggerZ: 68,
+      label: 'ESCALINATA DEL MAUSOLEO',
+      spawns: [
+        { kind: 'hound', offsetX: -1.2, offsetZ: 8.6, delay: 0 },
+        { kind: 'hound', offsetX: 1.15, offsetZ: 9.2, delay: 0.3 },
+        { kind: 'zombie', offsetX: -0.3, offsetZ: 10.2, delay: 0.6 },
+        { kind: 'armored', offsetX: 0.4, offsetZ: 11.4, delay: 1.0 },
+        { kind: 'cultist', offsetX: -1.35, offsetZ: 12.2, delay: 1.4 },
+      ],
+    },
+    props: [
+      { kind: 'medkit', offsetX: -1.65, z: 62.0 },
+      { kind: 'survivor', offsetX: 1.35, z: 71.5 },
+      { kind: 'crate', offsetX: 1.65, z: 78.0 },
+    ],
+  },
+
+  // ======================== ZONA 2: GRAN VESTÍBULO ========================
+  {
+    id: 'z2-foyer',
+    zoneIndex: 1,
+    zoneName: 'Gran Vestíbulo',
+    theme: 'hall',
+    startZ: 84,
+    endZ: 112,
+    curveX: -0.45,
+    yawOffset: -0.07,
+    encounter: {
+      triggerZ: 97,
+      label: 'SALÓN PRINCIPAL',
+      spawns: [
+        { kind: 'zombie', offsetX: -1.2, offsetZ: 8.8, delay: 0 },
+        { kind: 'armored', offsetX: 0.1, offsetZ: 9.8, delay: 0.3 },
+        { kind: 'cultist', offsetX: 1.4, offsetZ: 11.2, delay: 0.8 },
+        { kind: 'gargoyle', offsetX: -0.8, offsetZ: 11.8, delay: 1.2 },
+      ],
+    },
+    props: [
+      { kind: 'medkit', offsetX: -1.65, z: 92.0 },
+      { kind: 'crate', offsetX: 1.65, z: 105.0 },
+    ],
+  },
+  {
+    id: 'z2-gallery',
+    zoneIndex: 1,
+    zoneName: 'Gran Vestíbulo',
+    theme: 'hall',
+    startZ: 112,
+    endZ: 140,
+    curveX: 0.3,
+    yawOffset: 0.05,
+    encounter: {
+      triggerZ: 126,
+      label: 'GALERÍA DE RETRATOS',
+      spawns: [
+        { kind: 'gargoyle', offsetX: 1.1, offsetZ: 10.0, delay: 0 },
+        { kind: 'armored', offsetX: -0.7, offsetZ: 9.2, delay: 0.3 },
+        { kind: 'cultist', offsetX: 1.3, offsetZ: 11.4, delay: 0.6 },
+        { kind: 'hound', offsetX: -0.1, offsetZ: 10.6, delay: 1.1 },
+        { kind: 'zombie', offsetX: 0.7, offsetZ: 11.8, delay: 1.4 },
+      ],
+    },
+    props: [
+      { kind: 'survivor', offsetX: 1.35, z: 124.0 },
+      { kind: 'medkit', offsetX: -1.6, z: 134.0 },
+    ],
+  },
+  {
+    id: 'z2-library',
+    zoneIndex: 1,
+    zoneName: 'Gran Vestíbulo',
+    theme: 'hall',
+    startZ: 140,
+    endZ: 170,
+    curveX: -0.35,
+    yawOffset: -0.05,
+    encounter: {
+      triggerZ: 155,
+      label: 'BIBLIOTECA MALDITA',
+      spawns: [
+        { kind: 'armored', offsetX: -0.9, offsetZ: 9.0, delay: 0 },
+        { kind: 'armored', offsetX: 0.85, offsetZ: 9.8, delay: 0.35 },
+        { kind: 'gargoyle', offsetX: 0.0, offsetZ: 11.2, delay: 0.75 },
+        { kind: 'cultist', offsetX: -1.35, offsetZ: 12.0, delay: 1.1 },
+        { kind: 'hound', offsetX: 1.2, offsetZ: 10.8, delay: 1.45 },
+      ],
+    },
+    props: [
+      { kind: 'crate', offsetX: -1.65, z: 149.0 },
+      { kind: 'survivor', offsetX: 1.35, z: 158.0 },
+      { kind: 'medkit', offsetX: 1.65, z: 164.0 },
+    ],
+  },
+
+  // ======================== ZONA 3: CATACUMBAS Y LAB ========================
+  {
+    id: 'z3-crypt',
+    zoneIndex: 2,
+    zoneName: 'Catacumbas y Lab',
+    theme: 'catacombs',
+    startZ: 170,
+    endZ: 198,
+    curveX: -0.35,
+    yawOffset: -0.06,
+    encounter: {
+      triggerZ: 184,
+      label: 'CÁMARA DE ESPECÍMENES',
+      spawns: [
+        { kind: 'hound', offsetX: -1.1, offsetZ: 8.6, delay: 0 },
+        { kind: 'hound', offsetX: 1.1, offsetZ: 9.2, delay: 0.25 },
+        { kind: 'armored', offsetX: 0.0, offsetZ: 10.5, delay: 0.6 },
+        { kind: 'cultist', offsetX: -1.35, offsetZ: 11.8, delay: 0.9 },
+        { kind: 'gargoyle', offsetX: 0.9, offsetZ: 11.5, delay: 1.3 },
+      ],
+    },
+    props: [
+      { kind: 'crate', offsetX: -1.6, z: 178.0 },
+      { kind: 'medkit', offsetX: 1.65, z: 192.0 },
+    ],
+  },
+  {
+    id: 'z3-tunnel',
+    zoneIndex: 2,
+    zoneName: 'Catacumbas y Lab',
+    theme: 'catacombs',
+    startZ: 198,
+    endZ: 226,
+    curveX: 0.4,
+    yawOffset: 0.06,
+    encounter: {
+      triggerZ: 212,
+      label: 'TÚNELES DE SANGRE',
+      spawns: [
+        { kind: 'zombie', offsetX: -1.15, offsetZ: 8.5, delay: 0 },
+        { kind: 'zombie', offsetX: 1.05, offsetZ: 9.0, delay: 0.2 },
+        { kind: 'hound', offsetX: 0.0, offsetZ: 9.6, delay: 0.5 },
+        { kind: 'cultist', offsetX: -1.25, offsetZ: 11.4, delay: 0.85 },
+        { kind: 'cultist', offsetX: 1.25, offsetZ: 11.6, delay: 1.1 },
+        { kind: 'armored', offsetX: 0.15, offsetZ: 10.8, delay: 1.45 },
+      ],
+    },
+    props: [
+      { kind: 'survivor', offsetX: -1.35, z: 210.0 },
+      { kind: 'crate', offsetX: 1.6, z: 220.0 },
+    ],
+  },
+  {
+    id: 'z3-reactor',
+    zoneIndex: 2,
+    zoneName: 'Catacumbas y Lab',
+    theme: 'catacombs',
+    startZ: 226,
+    endZ: 256,
+    curveX: -0.3,
+    yawOffset: -0.05,
+    encounter: {
+      triggerZ: 241,
+      label: 'LABORATORIO CENTRAL',
+      spawns: [
+        { kind: 'armored', offsetX: -0.85, offsetZ: 9.2, delay: 0 },
+        { kind: 'armored', offsetX: 0.9, offsetZ: 9.6, delay: 0.3 },
+        { kind: 'gargoyle', offsetX: -1.1, offsetZ: 11.0, delay: 0.7 },
+        { kind: 'gargoyle', offsetX: 1.1, offsetZ: 11.2, delay: 0.95 },
+        { kind: 'cultist', offsetX: 0.0, offsetZ: 12.4, delay: 1.35 },
+      ],
+    },
+    props: [
+      { kind: 'medkit', offsetX: -1.65, z: 235.0 },
+      { kind: 'survivor', offsetX: 1.35, z: 244.0 },
+      { kind: 'crate', offsetX: 1.65, z: 250.0 },
+    ],
+  },
+
+  // ======================== ZONA 4: TEJADO DE LA MANSIÓN ========================
+  {
+    id: 'z4-parapet',
+    zoneIndex: 3,
+    zoneName: 'Tejado de la Mansión',
+    theme: 'rooftop',
+    startZ: 256,
+    endZ: 284,
+    curveX: 0.25,
+    yawOffset: 0.04,
+    encounter: {
+      triggerZ: 270,
+      label: 'ASALTO EN LA CORNISA',
+      spawns: [
+        { kind: 'gargoyle', offsetX: -1.0, offsetZ: 9.8, delay: 0 },
+        { kind: 'gargoyle', offsetX: 1.0, offsetZ: 10.2, delay: 0.3 },
+        { kind: 'armored', offsetX: 0.0, offsetZ: 9.5, delay: 0.65 },
+        { kind: 'cultist', offsetX: -1.3, offsetZ: 11.6, delay: 1.0 },
+        { kind: 'cultist', offsetX: 1.3, offsetZ: 11.8, delay: 1.3 },
+      ],
+    },
+    props: [
+      { kind: 'medkit', offsetX: -1.65, z: 264.0 },
+      { kind: 'crate', offsetX: 1.65, z: 278.0 },
+    ],
+  },
+  {
+    id: 'z4-spire',
+    zoneIndex: 3,
+    zoneName: 'Tejado de la Mansión',
+    theme: 'rooftop',
+    startZ: 284,
+    endZ: 312,
+    curveX: -0.25,
+    yawOffset: -0.04,
+    encounter: {
+      triggerZ: 298,
+      label: 'PUENTE DEL CAMPANARIO',
+      spawns: [
+        { kind: 'hound', offsetX: -1.1, offsetZ: 8.8, delay: 0 },
+        { kind: 'hound', offsetX: 1.1, offsetZ: 9.0, delay: 0.25 },
+        { kind: 'armored', offsetX: -0.45, offsetZ: 10.0, delay: 0.6 },
+        { kind: 'armored', offsetX: 0.55, offsetZ: 10.6, delay: 0.9 },
+        { kind: 'gargoyle', offsetX: 0.0, offsetZ: 11.5, delay: 1.25 },
+        { kind: 'cultist', offsetX: 1.35, offsetZ: 12.2, delay: 1.55 },
+      ],
+    },
+    props: [
+      { kind: 'survivor', offsetX: -1.35, z: 296.0 },
+      { kind: 'medkit', offsetX: 1.65, z: 306.0 },
+    ],
+  },
+  {
+    id: 'z4-rooftop',
+    zoneIndex: 3,
+    zoneName: 'Tejado de la Mansión',
+    theme: 'rooftop',
+    startZ: 312,
+    endZ: 340,
+    curveX: 0,
+    yawOffset: 0,
+    encounter: {
+      triggerZ: 325,
+      label: 'JEFE EN EL TEJADO: EMPERATRIZ ALADA',
+      spawns: [
+        { kind: 'boss', offsetX: 0, offsetZ: 10.5, delay: 0 },
+      ],
+    },
+    props: [
+      { kind: 'medkit', offsetX: -1.7, z: 319.0 },
+      { kind: 'crate', offsetX: 1.7, z: 321.0 },
+    ],
+  },
+];
+
+export const TOTAL_ZONES = 4;

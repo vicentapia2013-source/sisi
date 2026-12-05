@@ -1,0 +1,6 @@
+{
+  "name": "La Casa de los Muertos 16-Bit",
+  "description": "Shooter sobre rieles estilo House of the Dead con gráficos pixel art de 16 bits estilo SNES, puntero con ratón, disparos con clic y 4 zonas con jefe final.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
